@@ -11,21 +11,26 @@ Systems Engineering student at **Universidad de Córdoba** (Colombia) and part o
 - Hardware: a USB NFC reader and one ordinary computer, no internet needed.
 - Stack: Python · SQLite · TypeScript · PC/SC · Playwright · bilingual ES/EN.
 
-#### 🛠️ Tech I work with
+#### 🛠️ My stack: tier list
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=archlinux&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://img.shields.io/badge/S-FF7F7F?style=for-the-badge" alt="S tier"><br><sub><b>Daily drivers</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=py,ts,js,html,css,git,arch" alt="Python, TypeScript, JavaScript, HTML, CSS, Git, Arch Linux"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/A-FFBF7F?style=for-the-badge" alt="A tier"><br><sub><b>Confident</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=java,php,laravel,postgres,mysql,supabase,sqlite" alt="Java, PHP, Laravel, PostgreSQL, MySQL, Supabase, SQLite"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/B-FFDF7F?style=for-the-badge" alt="B tier"><br><sub><b>Used in projects</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=gcp,tailwind,nodejs,bash,vscode" alt="Google Cloud, Tailwind CSS, Node.js, Bash, VS Code"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/C-BFFF7F?style=for-the-badge" alt="C tier"><br><sub><b>Learning</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=django,linux" alt="Django, Linux networking"></td>
+  </tr>
+</table>
 
 #### 🌱 What I'm into
 - **EdTech:** classroom tools, interactive learning resources and hardware integrations (NFC, cameras, 3D printing with Bambu Lab).
